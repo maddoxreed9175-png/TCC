@@ -72,6 +72,7 @@ Testing/
 # IDEs
 .idea/
 .zed/
+.claude/
 
 # Generated Files
 output.txt

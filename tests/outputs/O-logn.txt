@@ -1,0 +1,2 @@
+logarithmicTime: max loop nesting depth = 1
+main: max loop nesting depth = 0

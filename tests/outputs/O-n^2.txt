@@ -1,0 +1,10 @@
+quadraticTime: max loop nesting depth = 2
+  for loop:
+    init: int i = 0;
+    cond: i < n - 1
+    inc:  i++
+  for loop:
+    init: int j = 0;
+    cond: j < n - i - 1
+    inc:  j++
+main: max loop nesting depth = 0

@@ -1,0 +1,6 @@
+linearTime: max loop nesting depth = 1
+  for loop:
+    init: int i = 0;
+    cond: i < arr.size()
+    inc:  i++
+main: max loop nesting depth = 0

@@ -1,0 +1,6 @@
+factorialTime: max loop nesting depth = 1
+  for loop:
+    init: int i = l;
+    cond: i <= r
+    inc:  i++
+main: max loop nesting depth = 0

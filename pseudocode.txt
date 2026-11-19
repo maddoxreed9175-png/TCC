@@ -1,14 +1,16 @@
-def traverse() {
+def traverse(stmt, tracked_vars) {
     largest_nested_tc = 1;
     nested_tc = 1;
+
     add function to visited
     if stmt is loop
         nested_tc = traverse(loop)
         if nested_tc > largest_nested_tc:
-            largest_nested_tc = nestsed_tc;
+            largest_nested_tc = nested_tc;
     elif stmt is function
         if isRecursive:
-            ...
+            numrec += 1
+            nested_tc = numrec^traverse(function)
         else
             nested_tc = traverse(function)
     elif stmt is declaration

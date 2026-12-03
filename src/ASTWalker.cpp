@@ -103,7 +103,8 @@ static std::optional<Complexity> libraryCost(const FunctionDecl *Callee) {
   static const std::set<std::string> Linear = {
       "accumulate", "reverse", "max_element", "min_element", "fill",
       "copy",       "for_each", "find_if",    "count_if",    "unique",
-      "iota",       "memset",  "memcpy",      "strlen",      "strcmp"};
+      "iota",       "memset",  "memcpy",      "strlen",      "strcmp",
+      "inplace_merge"};
   static const std::set<std::string> Log = {"binary_search", "lower_bound",
                                             "upper_bound"};
 

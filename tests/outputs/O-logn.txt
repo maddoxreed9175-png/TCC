@@ -1,2 +1,7 @@
-logarithmicTime: max loop nesting depth = 1
-main: max loop nesting depth = 0
+### Time Complexity Calculator ###
+tests\inputs\O-logn.cpp
+- logarithmicTime: O(log n)
+- main: O(log n)
+
+Files Analyzed: 1
+Functions Analyzed: 2

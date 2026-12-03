@@ -1,2 +1,7 @@
-constantTime: max loop nesting depth = 0
-main: max loop nesting depth = 0
+### Time Complexity Calculator ###
+tests\inputs\O-1.cpp
+- constantTime: O(1)
+- main: O(1)
+
+Files Analyzed: 1
+Functions Analyzed: 2

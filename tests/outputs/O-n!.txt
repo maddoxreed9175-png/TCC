@@ -1,6 +1,7 @@
-factorialTime: max loop nesting depth = 1
-  for loop:
-    init: int i = l;
-    cond: i <= r
-    inc:  i++
-main: max loop nesting depth = 0
+### Time Complexity Calculator ###
+tests\inputs\O-n!.cpp
+- factorialTime: O(n!)
+- main: O(n!)
+
+Files Analyzed: 1
+Functions Analyzed: 2

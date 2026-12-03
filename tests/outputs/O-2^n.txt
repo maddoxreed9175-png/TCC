@@ -1,2 +1,7 @@
-exponentialTime: max loop nesting depth = 0
-main: max loop nesting depth = 0
+### Time Complexity Calculator ###
+tests\inputs\O-2^n.cpp
+- exponentialTime: O(2^n)
+- main: O(2^n)
+
+Files Analyzed: 1
+Functions Analyzed: 2

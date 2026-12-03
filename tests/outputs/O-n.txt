@@ -1,6 +1,7 @@
-linearTime: max loop nesting depth = 1
-  for loop:
-    init: int i = 0;
-    cond: i < arr.size()
-    inc:  i++
-main: max loop nesting depth = 0
+### Time Complexity Calculator ###
+tests\inputs\O-n.cpp
+- linearTime: O(n)
+- main: O(n)
+
+Files Analyzed: 1
+Functions Analyzed: 2

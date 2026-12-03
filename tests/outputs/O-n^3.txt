@@ -1,14 +1,7 @@
-cubicTime: max loop nesting depth = 3
-  for loop:
-    init: int i = 0;
-    cond: i < n
-    inc:  i++
-  for loop:
-    init: int j = 0;
-    cond: j < n
-    inc:  j++
-  for loop:
-    init: int k = 0;
-    cond: k < n
-    inc:  k++
-main: max loop nesting depth = 0
+### Time Complexity Calculator ###
+tests\inputs\O-n^3.cpp
+- cubicTime: O(n^3)
+- main: O(n^3)
+
+Files Analyzed: 1
+Functions Analyzed: 2

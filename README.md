@@ -32,15 +32,6 @@ separately. Run `tcc.exe --help` to list all options.
 Use small, self-contained files while testing. Files that include third-party
 headers will produce errors unless you give their include paths after the `--`.
 
-## What it reports
-
-For every function **defined in the file you pass** (functions from included
-headers are skipped), TCC prints:
-
-- the function's maximum loop nesting depth, counting `for`, `while`,
-  `do`/`while`, and range-based `for` loops
-- the init, condition, and increment of each `for` loop
-
 ## Example
 
 Running TCC on [`tests/inputs/O-n^2.cpp`](tests/inputs/O-n%5E2.cpp), a bubble sort:
@@ -50,14 +41,11 @@ Running TCC on [`tests/inputs/O-n^2.cpp`](tests/inputs/O-n%5E2.cpp), a bubble so
 ```
 
 ```text
-quadraticTime: max loop nesting depth = 2
-  for loop:
-    init: int i = 0;
-    cond: i < n - 1
-    inc:  i++
-  for loop:
-    init: int j = 0;
-    cond: j < n - i - 1
-    inc:  j++
-main: max loop nesting depth = 0
+### Time Complexity Calculator ###
+C:\dev\TCC\tests\inputs\O-n^2.cpp
+- main: O(n^2)
+- quadraticTime: O(n^2)
+
+Files Analyzed: 1
+Functions Analyzed: 2
 ```

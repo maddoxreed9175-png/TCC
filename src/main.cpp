@@ -1,3 +1,4 @@
+#include "Report.h"
 #include "TCC.h"
 
 #include "clang/Tooling/CommonOptionsParser.h"
@@ -26,5 +27,10 @@ int main(int argc, const char **argv) {
                           OptionsParser.getSourcePathList());
 
   // For every source file, parse, and then give the AST to TCC
-  return Tool.run(tooling::newFrontendActionFactory<TCC>().get());
+  ComplexityResults Results;
+  TCCActionFactory Factory(Results);
+  int Status = Tool.run(&Factory);
+
+  printReport(Results);
+  return Status;
 }
